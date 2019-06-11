@@ -4,7 +4,7 @@
  - Definerar tíðir og konstantar
  - Defierar tíðir við illveðrum
  - Lesur ='følaranr'.cat= frá mappuni =../DST/'følaranr'/=
- - Ger mappuna =../trykktalvur= um ikki er gjørd
+ - Ger mappuna =../trykktalvur= um hon ikki er gjørd
  - Definerar funkur sum =trykk_ hovuds.py= og =trykk_ hovuds_alt.py= brúka
 ** =trykk_hovuds.py=
 Fyri hvørt illveðrið sær
