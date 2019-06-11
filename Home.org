@@ -1,14 +1,14 @@
-Welcome to the Trystmatarar_a_not wiki!
-**** =trykk_filar= og =trykk_filar_bak20150516=
+* Welcome to the Trystmatarar_a_not wiki!
+** =trykk_filar= og =trykk_filar_bak20150516=
 - útgingnar filur, fílurnar =trykk_hovuds.py= og =trykk_funkur.py= eru komnar í stadin fyri
-**** =trykk_funkur.py= 
+** =trykk_funkur.py= 
 - Inndata :: @@latex:~@@
  - Definerar tíðir og konstantar
  - Defierar tíðir við illveðrum
  - Lesur ='følaranr'.cat= frá mappuni =../DST/'følaranr'/=
  - Ger mappuna =../trykktalvur= um ikki er gjørd
  - Definerar funkur sum =trykk_ hovuds.py= og =trykk_ hovuds_alt.py= brúka
-**** =trykk_hovuds.py= @@latex:\\@@
+** =trykk_hovuds.py= @@latex:\\@@
 Fyri hvørt illveðrið sær
 - Inndata :: @@latex:~@@
  - lesur filurnar =sjógvhiti=, =barometurstandur= og =lufthiti=, data frá =lv.fo/databses/
@@ -19,5 +19,5 @@ Fyri hvørt illveðrið sær
  - skeivar til =../trykfilur/'folaranavn'.try=
  - skrivar til =../trykfilur/aldutalva= og =-streymtalva=
  - plottar fílur til mappuna =../Rapp/mydir/=
-**** =trykk_hovuds_alt.py= @@latex:\\@@
+** =trykk_hovuds_alt.py= @@latex:\\@@
 Sum  =trykk_hovuds.py= men fyri alt tíðarskeiði
