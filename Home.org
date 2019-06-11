@@ -1,6 +1,4 @@
 * Welcome to the Trystmatarar_a_not wiki!
-** =trykk_filar= og =trykk_filar_bak20150516=
-- útgingnar filur, fílurnar =trykk_hovuds.py= og =trykk_funkur.py= eru komnar í stadin fyri
 ** =trykk_funkur.py= 
 - Inndata ::
  - Definerar tíðir og konstantar
